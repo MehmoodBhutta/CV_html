@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehmood Jamal Bhutta</title>
+<meta name="description" content="AI engineer in Lahore, Pakistan. MCP servers, AI agents and n8n automation.">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mehmood Jamal Bhutta",
+  "jobTitle": "AI Engineer",
+  "email": "mailto:mehmoodjbhutta@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK" },
+  "worksFor": { "@type": "Organization", "name": "Smart Marketer" },
+  "sameAs": ["https://www.linkedin.com/in/mehmood-jb", "https://github.com/MehmoodBhutta"]
+}
+</script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    max-width: 50rem;
+    margin: 5rem 2rem 6rem clamp(2rem, 13vw, 14rem);
+    font: 1rem/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #000;
+    background: #fff;
+  }
+  a { color: #0033cc; text-underline-offset: .15em; }
+  a:hover { text-decoration-thickness: 2px; }
+
+  h1 { font-size: 1.75rem; line-height: 1.2; letter-spacing: -.015em; }
+  header p { max-width: 36rem; margin-top: .75rem; }
+  header ul { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-top: .75rem; list-style: none; }
+
+  section { display: grid; grid-template-columns: 8rem minmax(0, 1fr); margin-top: 2.75rem; }
+  h2 { font-size: 1rem; font-weight: 400; color: #666; }
+  h3 { font-size: 1rem; }
+  .when { color: #666; }
+  h3 ~ p:not(.when), h3 ~ ul { margin-top: .6rem; }
+  section ul { padding-left: 1.1rem; }
+  section li + li { margin-top: .4rem; }
+  .entry + .entry { margin-top: 1.75rem; }
+  .entry p + p { margin-top: .4rem; }
+  .entry .when { margin-top: 0; }
+
+  @media (max-width: 40rem) {
+    body { margin: 2.5rem 1.25rem 4rem; }
+    section { display: block; margin-top: 2.25rem; }
+    h2 { margin-bottom: .4rem; }
+  }
+
+  @media print {
+    @page { size: A4; margin: 14mm 18mm 12mm; }
+    body { max-width: none; margin: 0; font-size: 9.75pt; line-height: 1.38; }
+    h1 { font-size: 17pt; }
+    h2, h3 { font-size: inherit; }
+    h3 ~ p:not(.when), h3 ~ ul, .entry p + p { margin-top: 1mm; }
+    .entry h3 + .when { margin-top: 0; }
+    header p { max-width: none; }
+    a { color: #000; text-decoration: none; }
+    section { grid-template-columns: 24mm minmax(0, 1fr); margin-top: 5mm; }
+    section li + li { margin-top: .9mm; }
+    .entry + .entry { margin-top: 3mm; }
+    li, .entry p { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Mehmood Jamal Bhutta</h1>
+  <p>AI engineer in Lahore, Pakistan. I build MCP servers, AI agents and n8n automation at Smart Marketer, for a team that tracks how brands show up in AI answers. Available for remote roles.</p>
+  <ul>
+    <li><a href="mailto:mehmoodjbhutta@gmail.com">mehmoodjbhutta@gmail.com</a></li>
+    <li><a href="https://github.com/MehmoodBhutta">github.com/MehmoodBhutta</a></li>
+    <li><a href="https://www.linkedin.com/in/mehmood-jb">linkedin.com/in/mehmood-jb</a></li>
+  </ul>
+</header>
+
+<main>
+
+  <section>
+    <h2>Work</h2>
+    <div>
+      <div class="entry">
+        <h3>AI Engineer, Smart Marketer</h3>
+        <p class="when">Feb 2024 to present, remote</p>
+        <ul>
+          <li>MCP servers for the company’s brand data, visibility reports and Reddit data, and a Slack agent that uses them. The team pulls reports, looks up citations and starts workflows from Slack.</li>
+          <li>The SQL database behind the reports, the agent and the MCP tools.</li>
+          <li>A pipeline that tracks brand mentions across several sources using the OpenAI and Anthropic APIs, with validated structured output.</li>
+          <li>A GPT-4 system that scores how visible a brand is in AI answers.</li>
+          <li>A prototype audit tool that crawls a site for AI-readiness and compares citation rates across ChatGPT, Perplexity, Claude and Gemini.</li>
+          <li>10+ n8n workflows in production, self-hosted on AWS, with no unplanned downtime over 12 months.</li>
+          <li>60% fewer production incidents after I standardized error handling and output checks and moved the workflows into Git.</li>
+          <li>Uptime checks and Slack alerts on every production workflow, and separate dev, staging and production environments.</li>
+          <li>Integrations with 8+ third-party APIs, including an OAuth-based Reddit tool: token refresh, pagination, rate limits, retries.</li>
+          <li>A self-hosted chat platform that gives the wider team several models through OpenRouter. It started on Open WebUI and later moved to an agent framework.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <h3>Python Programmer, Stream Consultant</h3>
+        <p class="when">Dec 2023 to Feb 2024, Lahore</p>
+        <p>Scripts to replace manual data entry, and scrapers for product, pricing and listing data from eBay, Amazon and ticketing sites.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Project</h2>
+    <div class="entry">
+      <h3><a href="https://github.com/MehmoodBhutta/aeo-visibility-suite">aeo-visibility-suite</a></h3>
+      <p>Runs a list of questions through GPT-4, Perplexity and Google AI Mode, pulls out the brands mentioned, scores where yours ranks and writes the results to a Google Sheet. n8n, OpenRouter, DataForSEO, JavaScript.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="entry">
+      <p>Python, JavaScript (Node.js), SQL (MySQL, SQLite)</p>
+      <p>MCP, tool calling, multi-agent orchestration, OpenAI and Anthropic APIs, OpenRouter, Open WebUI, Hermes Agent</p>
+      <p>n8n, REST, webhooks, OAuth 2.0, Slack API</p>
+      <p>AWS, DigitalOcean, Docker, Linux, Git</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div>
+      <div class="entry">
+        <!-- Add the subject and year -->
+        <h3>Level 5 Diploma, Pearson College London</h3>
+        <p class="when">UK higher-education qualification, undergraduate level</p>
+      </div>
+      <div class="entry">
+        <h3>Data Science, Python and Django Bootcamp, Knowledge Streams</h3>
+        <p class="when">Nine months: Python, Django, data analysis, machine learning fundamentals</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
